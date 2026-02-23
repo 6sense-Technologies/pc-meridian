@@ -9,6 +9,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { SLIDES } from "./slides";
+import { ThankYouCarousel } from "./thank-you-carousel";
 import { cn } from "@/lib/utils";
 
 const HOME_SECTIONS = [
@@ -604,7 +605,7 @@ export function SlideContent({
           </div>
         </div>
       ) : isThankYou ? (
-        <div className="flex flex-col items-center justify-center text-center">
+        <div className="flex flex-col items-center justify-center gap-6 text-center">
           <div className="flex flex-wrap items-center justify-center gap-8 sm:gap-12">
             <div className="flex h-16 w-40 items-center justify-center sm:h-20 sm:w-48">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -626,13 +627,14 @@ export function SlideContent({
               />
             </div>
           </div>
-          <h2 className="mt-8 text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+          <h2 className="text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
             Thank you
           </h2>
-          <p className="mt-4 max-w-md text-lg text-muted-foreground">
+          <p className="max-w-md text-lg text-muted-foreground">
             A partnership for success. We’re ready to build with you — questions
             or want to go deeper? Let’s talk.
           </p>
+          <ThankYouCarousel />
         </div>
       ) : (
         <>
